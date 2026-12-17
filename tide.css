@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--sea:#071018;--gold:#fed396;--paper:#fff8ed;--pale:#b9cce4;--border:#b3d4ff2b;--teal:#87ffe3}
+body{margin:0;background:radial-gradient(68em 43em at 86% -13em,#14465a,transparent),linear-gradient(165deg,#0d1f30,#071018 38em) no-repeat,var(--sea);color:#dce9f6;font:1.06rem/1.85 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;min-height:100vh}
+header,footer,main{width:min(90%,48rem);margin:auto}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;padding:1.3rem 0;border-bottom:1px solid var(--border)}
+header img{border-radius:.8rem;box-shadow:0 7px 18px #041221a6}
+a{color:var(--teal);text-underline-offset:.22em;overflow-wrap:anywhere}
+a:hover,a:focus-visible{color:var(--gold)}
+.brand{display:inline-flex;align-items:center;gap:.85rem;text-decoration:none;color:var(--paper);font:700 1.32rem/1.24 Georgia,"Songti SC",serif;letter-spacing:.12em}
+.brand small{display:block;font:bold .62rem/1.24 system-ui;margin-top:.22rem;letter-spacing:.24em;color:var(--gold)}
+.language{font-size:.94rem;min-height:44px;display:grid;align-items:center}
+.hero{width:100%;border-radius:1rem;border:1px solid var(--border);box-shadow:0 16px 40px #02080ea6;margin:1.5rem 0}
+h1,h2{color:var(--paper);line-height:1.25;font-family:Georgia,"Songti SC",serif;text-wrap:balance}
+h1{font-size:clamp(2.4rem,6.5vw,3.6rem);margin:.75rem 0 1.4rem}
+h2{font-size:1.45rem;margin:2.2rem 0 .6rem}
+p,ol,ul{margin:.75rem 0}ol,ul{padding-left:1.45rem}li::marker{color:var(--gold)}
+.top{display:flex;gap:.65rem;align-items:center;font-size:.69rem;font-weight:700;color:var(--gold);letter-spacing:.2em;margin-top:2.8rem}
+.top i{width:.72rem;height:.72rem;rotate:45deg;border:1px solid var(--gold);box-shadow:0 0 .85rem #fac77457;background:linear-gradient(to right,#ffc563 49%,transparent 49%)}
+.intro{font-size:1.16rem;color:var(--pale);margin-bottom:1.5rem}
+.cta{display:flex;gap:1rem;flex-wrap:wrap;margin:1.6rem 0}
+.btn{display:inline-block;padding:.72rem 1.25rem;border-radius:.7rem;border:1px solid var(--gold);color:var(--paper);text-decoration:none;font-weight:600;background:#163144}
+.btn:hover{background:#21465f;color:var(--gold)}
+details{border-bottom:1px solid var(--border);padding:.44rem 0}
+summary{cursor:pointer;font-weight:600;color:var(--paper);padding:.55rem 0}summary::marker{color:var(--gold)}
+details p{padding:0 .3rem .45rem .3rem}
+footer{border-top:1px solid var(--border);border-bottom:0;margin-top:4rem;padding:1.4rem 0 2.5rem;font-size:.91rem;color:var(--pale)}
+nav{display:flex;gap:1.4rem}
+@media(max-width:36rem){body{font-size:1rem}.top{margin-top:2rem}.intro{font-size:1.05rem}}
